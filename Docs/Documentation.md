@@ -1,6 +1,6 @@
 # Documentation
 
-<a href="https://github.com/ieepirzy/PhySiLight-Tools/blob/main/Packages/ieeLabTools/suomidocs.md"> Dokumentaation pikaohjeet suomeksi </a>
+<a href="https://github.com/ieepirzy/ieeLabTools/blob/main/Docs/suomidocs.md"> Dokumentaation pikaohjeet suomeksi </a>
 
 ## Quickstart / TL;DR
 
